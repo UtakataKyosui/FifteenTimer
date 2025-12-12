@@ -1,0 +1,14 @@
+#!/bin/bash
+# 15分タイマー起動スクリプト（本番版）
+
+# 仮想環境が存在しない場合はセットアップを促す
+if [ ! -d "venv" ]; then
+    echo "❌ 仮想環境が見つかりません。"
+    echo "まず setup.sh を実行してください:"
+    echo "  chmod +x setup.sh"
+    echo "  ./setup.sh"
+    exit 1
+fi
+
+# タイマーを起動
+./venv/bin/python3 fifteen_timer.py
